@@ -1,57 +1,240 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>StudioLAB | Privacy Policy</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StudioLAB Demo | Privacy Policy</title>
+  <style>
+    :root { --primary: #3a8dc4; --text: #1f2933; --muted: #5f6b7a; --bg: #f5f8fa; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--text); background: var(--bg); line-height: 1.6; }
+    header { background: var(--primary); color: #fff; padding: 32px 20px; }
+    header h1 { margin: 0 0 4px; font-size: 1.8rem; }
+    header p { margin: 0; opacity: .9; }
+    nav { margin-top: 12px; }
+    nav a { color: #fff; margin-right: 16px; font-weight: 600; }
+    main { max-width: 860px; margin: 0 auto; padding: 24px 20px 48px; }
+    section.lang { background: #fff; border-radius: 12px; padding: 8px 28px 24px; margin-bottom: 32px; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+    h2 { color: var(--primary); margin-top: 28px; font-size: 1.25rem; }
+    h3 { margin-bottom: 4px; font-size: 1.05rem; }
+    .note { background: #eef4f9; border-left: 4px solid var(--primary); padding: 12px 16px; border-radius: 4px; }
+    .todo { background: #fff3b0; padding: 0 4px; border-radius: 3px; }
+    .updated { color: var(--muted); font-size: .9rem; }
+  </style>
 </head>
-
 <body>
+  <header>
+    <h1>StudioLAB Demo &ndash; Privacy Policy</h1>
+    <p>App per Android e iOS &middot; Android: <code>com.cbsistemi.studio_lab_base</code></p>
+    <nav><a href="#it">Italiano</a><a href="#en">English</a></nav>
+  </header>
 
-    <h1>Privacy Policy</h1>
-    <pre>
-Finalità del Trattamento dei Dati raccolti
-I Dati dell’Utente sono raccolti per consentire al Titolare di fornire i propri Servizi, così come per le seguenti finalità: Monitoraggio dell'infrastruttura, Test di performance di contenuti e funzionalità (A/B testing) e Statistica.
+  <main>
+    <!-- ===================== ITALIANO ===================== -->
+    <section class="lang" id="it" lang="it">
+      <h2>Informativa sul trattamento dei dati personali</h2>
+      <p>Questa informativa spiega come l'app <strong>StudioLAB Demo</strong> tratta i dati personali, ai sensi degli articoli 13 e 14 del Regolamento (UE) 2016/679 (GDPR).</p>
+      <div class="note">
+        <p><strong>StudioLAB Demo è un'app dimostrativa.</strong> Mostra come funziona l'app per i pazienti dei centri che usano il gestionale StudioLAB. Sedi, prestazioni, prezzi e referti sono dati di prova, e le prenotazioni fatte nell'app non danno diritto ad alcuna prestazione.</p>
+        <p>Per questo ti chiediamo di <strong>non inserire dati reali</strong>, tuoi o di altre persone, con una sola eccezione: il numero di cellulare, se vuoi ricevere il codice di conferma via SMS.</p>
+      </div>
 
-Monitoraggio dell'infrastruttura
-Questo tipo di servizi permette a questa Applicazione di monitorare l’utilizzo ed il comportamento di componenti della stessa, per consentirne il miglioramento delle prestazioni e delle funzionalità, la manutenzione o la risoluzione di problemi.
+      <h2>1. Titolare del trattamento</h2>
+      <p>C.B. Sistemi S.r.l. (CBSistemi)<br>
+        Sede: <span class="todo">[DA COMPLETARE: indirizzo della sede legale]</span><br>
+        Partita IVA: <span class="todo">[DA COMPLETARE]</span><br>
+        Email per la privacy: <span class="todo">[DA COMPLETARE: indirizzo email]</span><br>
+        Responsabile della protezione dei dati (DPO): <span class="todo">[DA COMPLETARE: contatto del DPO, oppure togliere questa riga se non è stato nominato]</span></p>
 
-I Dati Personali trattati dipendono dalle caratteristiche e della modalità d’implementazione di questi servizi, che per loro natura filtrano l’attività di questa Applicazione.
+      <h2>2. Quali dati trattiamo e perché</h2>
 
-Firebase Crash Reporting (Google Inc.) Firebase Crash Reporting è un servizio di monitoraggio fornito da Google, Inc.
+      <h3>Prenotazione senza account</h3>
+      <p>Per prenotare senza account l'app chiede codice fiscale, nome, cognome, data di nascita, email, numero di cellulare ed eventuali note. Insieme a questi dati invia la prestazione scelta, la sede, la data e l'ora, e un identificativo casuale generato dall'app sul tuo dispositivo.</p>
+      <p>Usiamo questi dati per registrare la prenotazione nell'ambiente dimostrativo di StudioLAB e per inviarti il codice di conferma. Dalla prestazione prenotata si possono ricavare informazioni sulla salute.</p>
+      <p>Base giuridica:</p>
+      <ul>
+        <li>la tua richiesta di prenotazione (art. 6, par. 1, lett. b del GDPR);</li>
+        <li>per le informazioni sulla salute, il tuo consenso esplicito (art. 9, par. 2, lett. a), che presti confermando la prenotazione.</li>
+      </ul>
 
-Dati Personali raccolti: varie tipologie di Dati secondo quanto specificato dalla privacy policy del servizio.
+      <h3>Codice di conferma via SMS</h3>
+      <p>Per confermare una prenotazione fatta senza account ti inviamo un codice via SMS. Il numero di cellulare e il testo del messaggio passano da un fornitore di servizi SMS (Skebby), che li tratta per nostro conto.</p>
 
-Luogo del trattamento: USA – Privacy Policy.
+      <h3>Accesso con account</h3>
+      <p>Se accedi con un account, l'app invia username e password per l'autenticazione. Poi mostra le prenotazioni, le accettazioni, i referti e gli altri documenti collegati all'account. Nell'app dimostrativa gli account sono di prova e non contengono dati sanitari reali.</p>
+      <p>Base giuridica: la fornitura del servizio che hai richiesto (art. 6, par. 1, lett. b).</p>
 
-Statistica
-I servizi contenuti nella presente sezione permettono al Titolare del Trattamento di monitorare e analizzare i dati di traffico e servono a tener traccia del comportamento dell’Utente.
+      <h3>Mappa e posizione</h3>
+      <ul>
+        <li><strong>Consenso al primo avvio.</strong> L'app ti chiede il consenso per mostrare la mappa di Google Maps e per localizzarti. Se lo presti, la tua scelta viene registrata sui nostri server con un identificativo del dispositivo, così possiamo dimostrare di averlo raccolto. Puoi revocare il consenso dalle impostazioni dell'app.</li>
+        <li><strong>Posizione.</strong> Se concedi il permesso, l'app usa la posizione del dispositivo solo sul telefono, per centrare la mappa e ordinare le sedi per distanza. La posizione non viene inviata ai nostri server.</li>
+        <li><strong>Google Maps.</strong> La mappa è fornita da Google. Mentre la usi, Google raccoglie l'indirizzo IP, informazioni sul dispositivo e sulla versione dell'app, le interazioni con la mappa (spostamento e zoom), un identificativo dell'SDK e i dati di eventuali errori. Google li tratta secondo la propria <a href="https://policies.google.com/privacy" rel="noopener">informativa sulla privacy</a>.</li>
+      </ul>
 
-Google Analytics for Firebase (Google Inc.) Google Analytics per Firebase, o Firebase Analytics, è un servizio di analisi fornito da Google Inc. Per una comprensione dell'utilizzo dei dati da parte di Google, si prega di consultare le norme per i partner di Google. Firebase Analytics potrebbe condividere Dati con altri servizi forniti da Firebase tra cui, ad esempio, Crash Reporting, Authentication, Remote Config o Notifications. L’utente può consultare questa privacy policy per avere una descrizione dettagliata degli altri strumenti usati dal Titolare. Per permettere il funzionamento di Firebase Analytics, questa Applicazione usa alcuni identificatori per periferiche mobili ovvero tecnologie simili ai cookie.
+      <h3>Notifiche</h3>
+      <p>L'app include Firebase Cloud Messaging, un servizio di Google per le notifiche, che genera un identificativo dell'installazione dell'app. Nell'app dimostrativa le notifiche sono disattivate, ma il componente genera comunque l'identificativo.</p>
 
-Dati Personali raccolti: Cookie; Dati di utilizzo;
+      <h3>Dati salvati solo sul telefono</h3>
+      <p>Sul telefono restano alcuni dati:</p>
+      <ul>
+        <li>le prenotazioni fatte senza account;</li>
+        <li>il token di accesso, in un'area di memoria protetta;</li>
+        <li>le preferenze dell'app;</li>
+        <li>i documenti che scarichi.</li>
+      </ul>
+      <p>Li cancelli uscendo dall'account o disinstallando l'app.</p>
 
-Luogo del trattamento: USA – Privacy Policy.
+      <h3>Segnalazione di un problema</h3>
+      <p>Se scegli di segnalarci un problema, l'app apre la tua app di posta con un messaggio da completare. Riceviamo solo quello che decidi di inviarci.</p>
 
-Ulteriori informazioni sul trattamento
-Informazioni non contenute in questa policy
-Ulteriori informazioni in relazione al trattamento dei Dati Personali potranno essere richieste in qualsiasi momento al Titolare del Trattamento utilizzando gli estremi di contatto.
+      <h3>Cosa non facciamo</h3>
+      <p>L'app non contiene pubblicità, non usa strumenti di analisi statistica né servizi esterni di raccolta degli errori, e non fa profilazione. Non vendiamo i dati e non accediamo a fotocamera, microfono, contatti o foto.</p>
 
-Log di sistema e manutenzione
-Per necessità legate al funzionamento ed alla manutenzione, questa Applicazione e gli eventuali servizi terzi da essa utilizzati potrebbero raccogliere log di sistema, ossia file che registrano le interazioni e che possono contenere anche Dati Personali, quali l’indirizzo IP Utente.
+      <h2>3. A chi comunichiamo i dati</h2>
+      <p>I dati sono trattati dal personale autorizzato di CBSistemi e conservati su server gestiti da CBSistemi <span class="todo">[DA COMPLETARE: dove si trovano i server o chi fornisce l'hosting]</span>.</p>
+      <p>Trattano dati per nostro conto, come responsabili del trattamento:</p>
+      <ul>
+        <li>il fornitore di servizi SMS (Skebby), per l'invio del codice di conferma;</li>
+        <li>Google, per Firebase Cloud Messaging.</li>
+      </ul>
+      <p>I dati raccolti dall'SDK di Google Maps sono trattati da Google secondo la propria informativa.</p>
+      <p>Non comunichiamo i dati ad altri soggetti, salvo che lo richieda la legge.</p>
 
-Modifiche a questa privacy policy
-Il Titolare del Trattamento si riserva il diritto di apportare modifiche alla presente privacy policy in qualunque momento dandone informazione agli Utenti su questa pagina e, se possibile, su questa Applicazione
+      <h2>4. Trasferimento dei dati fuori dall'Unione europea</h2>
+      <p>Google può trattare i dati anche negli Stati Uniti. Il trasferimento avviene con le garanzie previste dal GDPR: decisione di adeguatezza della Commissione europea per le aziende aderenti all'EU-U.S. Data Privacy Framework, oppure clausole contrattuali tipo.</p>
 
-Qualora le modifiche interessino trattamenti la cui base giuridica è il consenso, il Titolare provvederà a raccogliere nuovamente il consenso dell’Utente, se necessario.
+      <h2>5. Per quanto tempo conserviamo i dati</h2>
+      <ul>
+        <li><strong>Prenotazioni e anagrafiche create con l'app dimostrativa:</strong> vengono cancellate periodicamente, al più tardi entro <span class="todo">[DA DEFINIRE: numero di giorni, per esempio 90]</span> giorni.</li>
+        <li><strong>Registrazione del consenso:</strong> per il tempo necessario a dimostrare di averlo raccolto, o fino alla revoca.</li>
+        <li><strong>Dati salvati sul telefono:</strong> fino all'uscita dall'account o alla disinstallazione dell'app.</li>
+        <li><strong>Dati trattati da Google:</strong> secondo i tempi indicati da Google.</li>
+      </ul>
 
-Permessi per l’accesso ai Dati Personali presenti sulla periferica dell’Utente
-Dati Personali: Permesso Camera; Permesso Microfono; Permesso Telefono
+      <h2>6. I tuoi diritti</h2>
+      <p>Hai diritto di chiedere l'accesso ai tuoi dati, la rettifica, la cancellazione, la limitazione del trattamento e la portabilità, e di opporti al trattamento (articoli 15-22 del GDPR). Puoi revocare in qualsiasi momento il consenso prestato, senza effetti sul trattamento già fatto.</p>
+      <p>Per esercitare questi diritti, o per chiedere la cancellazione dei dati inseriti nell'app, scrivi a <span class="todo">[DA COMPLETARE: indirizzo email]</span>. Indica il numero di cellulare o il codice fiscale usati per prenotare. Rispondiamo entro 30 giorni.</p>
+      <p>Puoi anche cancellare una prenotazione direttamente dall'app, fino a tre giorni prima dell'appuntamento.</p>
+      <p>Se ritieni che il trattamento non rispetti il GDPR, puoi presentare reclamo al Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it" rel="noopener">www.garanteprivacy.it</a>).</p>
 
-Ultima modifica: 06 ottobre 2021
-        </pre>
+      <h2>7. Permessi richiesti dall'app</h2>
+      <ul>
+        <li><strong>Posizione:</strong> facoltativo, per centrare la mappa e trovare la sede più vicina.</li>
+        <li><strong>Accesso a internet:</strong> per comunicare con i server di StudioLAB.</li>
+      </ul>
+      <p>L'app non chiede accesso a fotocamera, microfono, telefono, contatti o foto.</p>
+
+      <h2>8. Minori</h2>
+      <p>L'app non è pensata per essere usata da minori di 14 anni.</p>
+
+      <h2>9. Modifiche a questa informativa</h2>
+      <p>Pubblichiamo su questa pagina ogni aggiornamento dell'informativa, con la data dell'ultima modifica. Se una modifica riguarda un trattamento basato sul consenso, te lo chiederemo di nuovo quando necessario.</p>
+
+      <p class="updated">Ultimo aggiornamento: 22 dicembre 2026</p>
+    </section>
+
+    <!-- ===================== ENGLISH ===================== -->
+    <section class="lang" id="en" lang="en">
+      <h2>Privacy notice</h2>
+      <p>This notice explains how the <strong>StudioLAB Demo</strong> app processes personal data, under Articles 13 and 14 of Regulation (EU) 2016/679 (GDPR).</p>
+      <div class="note">
+        <p><strong>StudioLAB Demo is a demonstration app.</strong> It shows how the patient app works for centers that use the StudioLAB management software. Locations, services, prices and reports are sample data, and bookings made in the app do not entitle you to any service.</p>
+        <p>For this reason, please <strong>do not enter real data</strong>, about yourself or other people, with one exception: your mobile number, if you want to receive the confirmation code by SMS.</p>
+      </div>
+
+      <h2>1. Data controller</h2>
+      <p>C.B. Sistemi S.r.l. (CBSistemi)<br>
+        Registered office: <span class="todo">[TO BE COMPLETED: registered office address]</span><br>
+        VAT number: <span class="todo">[TO BE COMPLETED]</span><br>
+        Privacy email: <span class="todo">[TO BE COMPLETED: email address]</span><br>
+        Data Protection Officer (DPO): <span class="todo">[TO BE COMPLETED: DPO contact, or remove this line if none has been appointed]</span></p>
+
+      <h2>2. What data we process and why</h2>
+
+      <h3>Booking without an account</h3>
+      <p>To book without an account, the app asks for your tax code, first name, last name, date of birth, email, mobile number and any notes. Together with these data it sends the chosen service, the location, the date and time, and a random identifier generated by the app on your device.</p>
+      <p>We use these data to record the booking in the StudioLAB demonstration environment and to send you the confirmation code. Health information can be inferred from the booked service.</p>
+      <p>Legal basis:</p>
+      <ul>
+        <li>your booking request (Art. 6(1)(b) GDPR);</li>
+        <li>for health information, your explicit consent (Art. 9(2)(a)), which you give by confirming the booking.</li>
+      </ul>
+
+      <h3>Confirmation code by SMS</h3>
+      <p>To confirm a booking made without an account, we send you a code by SMS. The mobile number and the message text go through an SMS service provider (Skebby), which processes them on our behalf.</p>
+
+      <h3>Signing in with an account</h3>
+      <p>If you sign in with an account, the app sends your username and password for authentication. It then shows the bookings, visits, reports and other documents linked to the account. In the demonstration app, accounts are test accounts and contain no real health data.</p>
+      <p>Legal basis: providing the service you requested (Art. 6(1)(b)).</p>
+
+      <h3>Map and location</h3>
+      <ul>
+        <li><strong>Consent at first launch.</strong> The app asks for your consent to show the Google Maps map and to locate you. If you give it, your choice is recorded on our servers with a device identifier, so that we can prove we collected it. You can withdraw your consent in the app settings.</li>
+        <li><strong>Location.</strong> If you grant the permission, the app uses the device location only on the phone, to center the map and sort locations by distance. Your location is not sent to our servers.</li>
+        <li><strong>Google Maps.</strong> The map is provided by Google. While you use it, Google collects your IP address, information about the device and the app version, map interactions (panning and zooming), an SDK identifier and data about any errors. Google processes these data under its own <a href="https://policies.google.com/privacy" rel="noopener">privacy policy</a>.</li>
+      </ul>
+
+      <h3>Notifications</h3>
+      <p>The app includes Firebase Cloud Messaging, a Google service for notifications, which generates an identifier for the app installation. In the demonstration app notifications are turned off, but the component still generates the identifier.</p>
+
+      <h3>Data stored only on the phone</h3>
+      <p>Some data stays on the phone:</p>
+      <ul>
+        <li>bookings made without an account;</li>
+        <li>the access token, in a protected storage area;</li>
+        <li>app preferences;</li>
+        <li>documents you download.</li>
+      </ul>
+      <p>You delete them by signing out or uninstalling the app.</p>
+
+      <h3>Reporting a problem</h3>
+      <p>If you choose to report a problem, the app opens your email app with a message to complete. We only receive what you decide to send us.</p>
+
+      <h3>What we do not do</h3>
+      <p>The app contains no advertising, uses no analytics tools or external crash-reporting services, and does no profiling. We do not sell data, and we do not access the camera, microphone, contacts or photos.</p>
+
+      <h2>3. Who we share data with</h2>
+      <p>Data are processed by authorized CBSistemi staff and stored on servers managed by CBSistemi <span class="todo">[TO BE COMPLETED: where the servers are located or who provides the hosting]</span>.</p>
+      <p>The following process data on our behalf, as processors:</p>
+      <ul>
+        <li>the SMS service provider (Skebby), to send the confirmation code;</li>
+        <li>Google, for Firebase Cloud Messaging.</li>
+      </ul>
+      <p>Data collected by the Google Maps SDK are processed by Google under its own privacy policy.</p>
+      <p>We do not share data with anyone else, unless required by law.</p>
+
+      <h2>4. Transfers outside the European Union</h2>
+      <p>Google may also process data in the United States. Transfers rely on the safeguards provided by the GDPR: the European Commission adequacy decision for companies participating in the EU-U.S. Data Privacy Framework, or standard contractual clauses.</p>
+
+      <h2>5. How long we keep data</h2>
+      <ul>
+        <li><strong>Bookings and patient records created with the demonstration app:</strong> deleted periodically, at the latest within <span class="todo">[TO BE DEFINED: number of days, e.g. 90]</span> days.</li>
+        <li><strong>Consent record:</strong> as long as needed to prove we collected it, or until you withdraw it.</li>
+        <li><strong>Data stored on the phone:</strong> until you sign out or uninstall the app.</li>
+        <li><strong>Data processed by Google:</strong> according to the periods stated by Google.</li>
+      </ul>
+
+      <h2>6. Your rights</h2>
+      <p>You have the right to request access to your data, rectification, erasure, restriction of processing and portability, and to object to processing (Articles 15-22 GDPR). You can withdraw your consent at any time, without affecting processing already carried out.</p>
+      <p>To exercise these rights, or to request deletion of the data entered in the app, write to <span class="todo">[TO BE COMPLETED: email address]</span>. Please include the mobile number or tax code used to book. We reply within 30 days.</p>
+      <p>You can also cancel a booking directly in the app, up to three days before the appointment.</p>
+      <p>If you believe the processing does not comply with the GDPR, you can lodge a complaint with the Italian Data Protection Authority, the Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it" rel="noopener">www.garanteprivacy.it</a>).</p>
+
+      <h2>7. Permissions requested by the app</h2>
+      <ul>
+        <li><strong>Location:</strong> optional, to center the map and find the nearest location.</li>
+        <li><strong>Internet access:</strong> to communicate with the StudioLAB servers.</li>
+      </ul>
+      <p>The app does not request access to the camera, microphone, phone, contacts or photos.</p>
+
+      <h2>8. Children</h2>
+      <p>The app is not intended for children under 14.</p>
+
+      <h2>9. Changes to this notice</h2>
+      <p>We publish every update of this notice on this page, with the date of the last change. If a change concerns processing based on consent, we will ask for your consent again where needed.</p>
+
+      <p class="updated">Last updated: 22 December 2026</p>
+    </section>
+  </main>
 </body>
-
 </html>
